@@ -1,0 +1,14 @@
+.env
+.server.pid
+server.log
+leads.jsonl
+
+recordings/
+transcripts/
+
+# Go build/test artifacts
+bin/
+dist/
+*.test
+*.out
+coverage.*
